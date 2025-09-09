@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille automatique - Articles pertinents</title>
+    <link>https://example.com/veille</link>
+    <description>Articles sélectionnés par IA</description>
+    <item>
+      <title><![CDATA[Analyse des tendances en radiologie]]></title>
+      <link>https://example.com/article1</link>
+      <description><![CDATA[Résumé de l'article sur les tendances en radiologie et l'usage de l'IA.]]></description>
+      <pubDate>Tue, 09 Sep 2025 18:15:56 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
